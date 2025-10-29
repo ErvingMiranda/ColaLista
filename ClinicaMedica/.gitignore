@@ -1,0 +1,62 @@
+# Excluir binarios, temporales y paquetes
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Archivos generados por compilación
+*.obj
+*.pdb
+*.exe
+*.dll
+*.log
+*.cache
+*.tmp
+*.ilk
+*.idb
+*.tlog
+*.lastbuildstate
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Sistema operativo
+[Tt]humbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.DS_Store
+
+# Publicación
+publish/
+*.PublishSettings
+
+# Test
+TestResults/
+*.trx
+*.coverage*
+
+# Resharper/JetBrains Rider
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+# Otros
+*.swp
+*.bak
+*.orig
+*.tmp
+
+# Archivos de configuración locales
+appsettings.*.json

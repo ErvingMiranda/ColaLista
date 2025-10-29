@@ -1,0 +1,24 @@
+# Build results
+bin/
+obj/
+
+# VS/VSCode
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# NuGet
+*.nupkg
+**/*.nupkg
+*.snupkg
+*.nuspec
+packages/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
